@@ -1,26 +1,22 @@
 # Left Behind by Me
 
 [![make.fun bounty](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/muherilobak-web/overslept-excuse-one-line/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/leaderboard)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7/muherilobak-web/overslept-excuse-one-line/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7)
 
-A one-line entry for the make.fun bounty **"The Funniest Excuse You Overslept With"**.
+An entry for the make.fun bounty "The Funniest Excuse You Overslept With":
+a single line blaming the whole morning on a dream self who heard the alarm,
+got ready, and commuted off without its owner.
 
-The alarm did its job — it just woke the wrong version of me. My dream self got ready, commuted, and left the real me behind in bed.
+> My alarm woke my dream self, who got ready and commuted without me.
 
-## Run
+## Running
 
-```bash
+```sh
 python3 main.py
 ```
 
-The program writes a single line of UTF-8 text to `entry.txt` inside the directory named by the `MAKEFUN_OUTPUT_DIR` environment variable, or to `/output` when that variable is not set. It creates the output directory if needed and sets the file mode to `0644`.
-
-To write somewhere else for a quick test:
-
-```bash
-MAKEFUN_OUTPUT_DIR=/tmp/overslept-excuse-test python3 main.py
-cat /tmp/overslept-excuse-test/entry.txt
-```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+The program writes the line to `entry.txt` inside the directory named by
+the `MAKEFUN_OUTPUT_DIR` environment variable, or `/output` when that
+variable is not set. It uses only the Python standard library, needs no
+network access, and always produces the same output.
